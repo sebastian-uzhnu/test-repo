@@ -1,0 +1,16 @@
+Id,FirstName,LastName,Email,Password,Role,DateCreated,LastLogin
+1,Vasya,Pupkin,a@gmail.com,1111,user,2025-01-01,2025-01-05
+1,SuperPuper,Admin,superadmin@gmail.com,0000,admin,2025-01-01,
+1,Yulia,Bosnar,yulia@gmail.com,11,user,2025-01-01,
+1,Оля,Привіт,gfdgdf@gmail.com,11,user,2025-01-01,
+1,Юра,Григор,fsdfds@gmail.com,11,user,2025-01-01,
+1,Jooohn,fsdfds,john@gmail.com,111111,user,2025-01-01,
+1,fsdf,fdsf,fdsfsd@g,11,user,2025-01-09,
+1,Hello,Bro,brohello@gmail.com,111111,user,2025-01-09,
+1,sfd,sdf,fsdf@,111111,user,2025-01-10,
+1,adsasd,asdasda,addassad@,111111,user,2025-01-10,
+1,sfdfds,fsdfds,sfdfds@,111111,user,2025-01-10,
+1,sfdfds,sdfsdf,sdfd@,1111111,user,2025-01-10,
+1,Sebastian,Admin,sebastian@gmail.com,123456,user,2025-01-10,
+
+1,S,S,s@gmail.com,111111,user,2026-01-08,

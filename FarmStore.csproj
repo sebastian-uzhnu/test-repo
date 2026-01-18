@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Folder Include="bin\Debug\net8.0\Data\Graphics\" />
+      <Folder Include="bin\Debug\net8.0\Data\Other\" />
+      <Folder Include="Data\Graphics\" />
+      <Folder Include="Data\Other\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Spectre.Console" Version="0.49.1" />
+      <PackageReference Include="Spectre.Console.Cli" Version="0.49.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="bin\Debug\net8.0\Data\Database\categories.csv" />
+      <None Include="bin\Debug\net8.0\Data\Database\config.csv" />
+      <None Include="bin\Debug\net8.0\Data\Database\products.csv" />
+      <None Include="bin\Debug\net8.0\Data\Database\users.csv" />
+    </ItemGroup>
+
+</Project>
